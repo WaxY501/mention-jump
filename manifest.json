@@ -3,5 +3,6 @@
   "description": "Floating button: jump to the latest mention/message and focus the chatbox.",
   "authors": [{ "name": "you" }],
   "main": "index.js",
+  "hash": "1"
   "vendetta": { "icon": "ic_message_edit" }
 }
